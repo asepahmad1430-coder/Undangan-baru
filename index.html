@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Undangan Pernikahan - Putri Rani Sapitri & Asep Ahmad Nurodin</title>
-  
+  <title>Undangan Pernikahan Putri Rani Sapitri &amp; Asep Ahmad Nurodin</title>
+  <meta name="description" content="Minggu, 20 Desember 2026 • Kp. Cirumput, Kec. Cugenang, Kab. Cianjur" />
+
+  <!-- Open Graph Meta Tags untuk Pratinjau Kartu WhatsApp -->
+  <meta property="og:title" content="Undangan Pernikahan Putri Rani Sapitri &amp; Asep Ahmad Nurodin" />
+  <meta property="og:description" content="Minggu, 20 Desember 2026 • Kp. Cirumput, Kec. Cugenang, Kab. Cianjur" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Cinzel Decorative, Cormorant Garamond, & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Google Fonts: Cormorant Garamond, Lora & Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
@@ -19,79 +26,81 @@
         extend: {
           colors: {
             cream: {
-              bg: '#FAF6F1',
-              card: '#FBF8F4',
+              outer: '#EFE8DF',
+              card: '#FAF6F1',
               box: '#EADBC8',
-              pill: '#E8D7C3',
-              border: '#D6C1A9',
+              border: '#D8C3AA',
+              boxBorder: '#C9B296',
             },
             brown: {
               dark: '#3F2E21',
-              medium: '#5C4433',
-              gold: '#A68358',
-              light: '#8A6D53',
+              medium: '#5A4332',
+              gold: '#8C6D46',
             }
           },
           fontFamily: {
-            display: ['"Cinzel Decorative"', 'serif'],
-            serif: ['"Cormorant Garamond"', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Cormorant Garamond"', 'serif'],
+            body: ['"Lora"', 'serif'],
+            arabic: ['"Amiri"', 'serif'],
           }
         }
       }
-    }
+    };
   </script>
 
   <style>
-    /* Latar belakang halaman luar */
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       background-color: #EFE8DF;
       color: #3F2E21;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Lora', serif;
       -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
     }
 
-    /* Efek kertas & cat air lembut sesuai referensi */
-    .invitation-sheet {
+    /* Tekstur kertas & gradasi cat air lembut cokelat-krem */
+    .invitation-card {
       background-color: #FAF6F1;
-      background-image: 
-        radial-gradient(circle at 88% 8%, rgba(226, 208, 187, 0.55) 0%, rgba(226, 208, 187, 0.22) 26%, transparent 52%),
-        radial-gradient(circle at 12% 92%, rgba(226, 208, 187, 0.55) 0%, rgba(226, 208, 187, 0.22) 28%, transparent 55%),
-        radial-gradient(circle at 50% 50%, rgba(255, 252, 248, 0.8) 0%, transparent 100%);
-      box-shadow: 0 20px 50px -12px rgba(63, 46, 33, 0.18), 0 4px 16px -4px rgba(63, 46, 33, 0.08);
+      background-image:
+        radial-gradient(circle at 90% 8%, rgba(234, 219, 200, 0.52) 0%, rgba(234, 219, 200, 0.18) 28%, transparent 55%),
+        radial-gradient(circle at 10% 92%, rgba(234, 219, 200, 0.52) 0%, rgba(234, 219, 200, 0.18) 28%, transparent 55%),
+        radial-gradient(circle at 50% 45%, rgba(255, 253, 250, 0.85) 0%, transparent 100%);
+      box-shadow: 0 18px 42px -12px rgba(63, 46, 33, 0.16), 0 4px 14px -4px rgba(63, 46, 33, 0.08);
       position: relative;
       overflow: hidden;
     }
 
-    /* Garis vertikal tipis dekoratif di sisi kiri dan kanan */
-    .side-ornament-line {
-      background: linear-gradient(to bottom, transparent, #B6956C 20%, #B6956C 80%, transparent);
+    /* Garis vertikal tipis dekoratif sisi kartu */
+    .side-line {
+      background: linear-gradient(to bottom, transparent, #8C6D46 25%, #8C6D46 75%, transparent);
     }
 
-    /* Efek edit langsung pada kotak nama tamu */
-    .editable-guest:focus {
-      outline: 2px dashed #A68358;
+    /* Efek fokus saat kotak nama tamu diedit langsung */
+    .editable-box[contenteditable="true"]:focus {
+      outline: 2px dashed #8C6D46;
       outline-offset: 4px;
       background-color: rgba(255, 255, 255, 0.45);
-      border-radius: 8px;
+      border-radius: 0.75rem;
     }
 
-    /* Animasi halus saat perpindahan halaman atau muat */
-    @keyframes fadeUp {
+    @keyframes fadeSlideUp {
       from {
         opacity: 0;
-        transform: translateY(14px);
+        transform: translateY(12px);
       }
       to {
         opacity: 1;
         transform: translateY(0);
       }
     }
-    .animate-fade-up {
-      animation: fadeUp 0.7s ease-out forwards;
+
+    .animate-card {
+      animation: fadeSlideUp 0.65s ease-out forwards;
     }
 
-    /* Mode Cetak / Print Friendly */
     @media print {
       body {
         background: #FAF6F1 !important;
@@ -99,7 +108,7 @@
       .no-print {
         display: none !important;
       }
-      .invitation-sheet {
+      .invitation-card {
         box-shadow: none !important;
         page-break-after: always;
         margin: 0 auto !important;
@@ -107,195 +116,154 @@
     }
   </style>
 </head>
-<body class="min-h-screen py-6 px-3 sm:px-6 flex flex-col items-center justify-start gap-8">
+<body class="min-h-screen py-5 sm:py-8 px-3 sm:px-6 flex flex-col items-center justify-start">
 
-  <!-- Toolbar Navigasi Atas & Pembuat Link Tamu -->
-  <header class="no-print w-full max-w-[540px] bg-white/90 backdrop-blur-md border border-cream-border rounded-2xl p-3 shadow-sm flex flex-wrap items-center justify-between gap-2 sticky top-3 z-40">
-    <div class="flex items-center gap-1 bg-cream-bg p-1 rounded-xl border border-cream-border/60">
-      <button id="btnViewAll" onclick="setPageView('all')" class="px-2.5 py-1.5 rounded-lg text-xs font-sans font-semibold bg-brown-dark text-cream-bg transition-all cursor-pointer">
-        Semua
-      </button>
-      <button id="btnViewCover" onclick="setPageView('cover')" class="px-2.5 py-1.5 rounded-lg text-xs font-sans font-medium text-brown-medium hover:bg-cream-box/50 transition-all cursor-pointer">
-        Hal. 1
-      </button>
-      <button id="btnViewContent" onclick="setPageView('content')" class="px-2.5 py-1.5 rounded-lg text-xs font-sans font-medium text-brown-medium hover:bg-cream-box/50 transition-all cursor-pointer">
-        Hal. 2
-      </button>
-    </div>
+  <!-- Kontainer Utama Dua Halaman Undangan (Bersih tanpa bilah navigasi atas) -->
+  <main class="w-full max-w-[520px] flex flex-col gap-7 pb-24">
 
-    <div class="flex items-center gap-1.5">
-      <button onclick="downloadHtmlFile()" title="Unduh file index.html untuk GitHub Pages" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-sans font-semibold bg-cream-bg text-brown-dark border border-cream-border hover:bg-cream-box/60 active:scale-95 transition-all cursor-pointer">
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-        </svg>
-        <span>Download HTML</span>
-      </button>
+    <!-- ===================================================== -->
+    <!-- HALAMAN 1: SAMPUL & PENERIMA TAMU                     -->
+    <!-- ===================================================== -->
+    <section id="page-cover" class="invitation-card w-full min-h-[750px] sm:min-h-[800px] rounded-2xl border border-cream-border px-6 sm:px-11 pt-14 pb-16 flex flex-col justify-between items-center text-center animate-card">
 
-      <button onclick="toggleGeneratorModal(true)" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-sans font-semibold bg-brown-gold text-white hover:bg-brown-medium active:scale-95 transition-all shadow-sm cursor-pointer">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
-        </svg>
-        <span>Buat Link Tamu</span>
-      </button>
-    </div>
-<body class="min-h-screen py-5 sm:py-8 px-3 sm:px-6 flex flex-col items-center justify-start gap-8">
-
-  <!-- Kontainer Utama Dua Halaman Undangan (Tampilan Bersih Tanpa Bilah Atas) -->
-  <main class="w-full max-w-[540px] flex flex-col gap-8 pb-24">
-
-    <!-- ========================================== -->
-    <!-- HALAMAN 1: COVER UNDANGAN                  -->
-    <!-- ========================================== -->
-    <section id="pageCover" class="invitation-sheet w-full min-h-[780px] sm:min-h-[820px] rounded-2xl border border-cream-border/70 px-6 sm:px-12 pt-16 pb-20 flex flex-col justify-between items-center text-center animate-fade-up">
-      
-      <!-- Ornamen Bunga Sudut Kiri Atas (Diperkecil & Rapat ke Sudut agar Bersih dari Teks) -->
-      <svg class="absolute -top-3 -left-3 w-28 h-28 sm:w-36 sm:h-36 opacity-75 pointer-events-none select-none" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Dedaunan Gold Line Art -->
-        <path d="M25 145 C55 125, 85 120, 125 130 C95 142, 65 148, 25 145 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M25 145 C65 136, 95 134, 125 130" stroke="#B8925A" stroke-width="0.9"/>
-        <path d="M90 25 C115 45, 145 50, 180 42 C152 60, 125 62, 90 25 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <!-- Ranting & Daun Cokelat Lembut -->
-        <path d="M12 195 Q22 145 45 105" stroke="#9B7B5B" stroke-width="1.5" stroke-linecap="round"/>
-        <ellipse cx="22" cy="175" rx="6" ry="15" transform="rotate(20 22 175)" fill="#C9AE93" opacity="0.8"/>
-        <ellipse cx="34" cy="148" rx="6" ry="14" transform="rotate(35 34 148)" fill="#B59475" opacity="0.75"/>
-        <ellipse cx="14" cy="152" rx="5" ry="12" transform="rotate(-15 14 152)" fill="#D8C3AE" opacity="0.85"/>
-        <!-- Daun Abu-abu/Krem Lembut -->
-        <path d="M40 75 Q85 60 115 88 Q75 102 40 75 Z" fill="#DCD6D0" opacity="0.75"/>
-        <path d="M40 75 Q80 78 115 88" stroke="#A89F96" stroke-width="0.8"/>
-        <!-- Ranting Beri Kecil -->
-        <path d="M110 25 Q150 32 190 20" stroke="#8C7A6B" stroke-width="1.2"/>
-        <circle cx="152" cy="36" r="4.5" fill="#A38970"/>
-        <circle cx="163" cy="34" r="4" fill="#BFA892"/>
-        <circle cx="192" cy="20" r="4.5" fill="#9E8267"/>
-        <!-- Bunga Utama Kiri Atas (Mawar Cat Air Krem & Cokelat) -->
-        <g transform="translate(36, 36)">
-          <circle cx="0" cy="0" r="34" fill="#E8DDD2"/>
-          <path d="M-26 -12 C-32 -28, -8 -36, 4 -24 C18 -34, 34 -20, 26 -4 C36 10, 22 28, 6 24 C-8 34, -28 24, -24 8 C-34 -2, -30 -10, -26 -12 Z" fill="#F2EAE1" stroke="#D1BFA9" stroke-width="1"/>
-          <path d="M-16 -8 C-20 -18, -4 -22, 4 -14 C14 -20, 22 -10, 16 0 C22 10, 12 18, 2 15 C-8 20, -18 14, -15 4 Z" fill="#E2D2C1" stroke="#C2AB92" stroke-width="0.9"/>
-          <path d="M-8 -4 C-10 -10, 0 -12, 4 -6 C9 -9, 12 -2, 8 4 C10 9, 3 12, -2 9 C-7 11, -11 6, -8 -4 Z" fill="#C9B097"/>
-          <circle cx="0" cy="0" r="4" fill="#9E7E5E"/>
+      <!-- Ornamen Bunga Sudut Kiri Atas (Proporsional & Rapat ke Pojok) -->
+      <svg class="absolute -top-2 -left-2 w-24 h-24 sm:w-32 sm:h-32 opacity-70 pointer-events-none select-none" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 135 C46 118, 74 114, 110 122 C84 134, 56 138, 18 135 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M80 18 C102 36, 130 40, 162 34 C136 50, 112 52, 80 18 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M10 175 Q18 132 38 96" stroke="#8C6D46" stroke-width="1.3" stroke-linecap="round"/>
+        <ellipse cx="18" cy="158" rx="5" ry="13" transform="rotate(20 18 158)" fill="#C9B296" opacity="0.75"/>
+        <ellipse cx="29" cy="134" rx="5" ry="12" transform="rotate(34 29 134)" fill="#B59876" opacity="0.7"/>
+        <path d="M35 66 Q76 54 102 78 Q66 90 35 66 Z" fill="#DDD5CC" opacity="0.75"/>
+        <circle cx="136" cy="30" r="4" fill="#A38665"/>
+        <circle cx="147" cy="28" r="3.5" fill="#C4AE94"/>
+        <!-- Mawar Utama -->
+        <g transform="translate(32, 32)">
+          <circle cx="0" cy="0" r="30" fill="#E8DDD2"/>
+          <path d="M-23 -10 C-28 -24, -7 -32, 3 -21 C16 -30, 30 -18, 23 -3 C32 9, 19 24, 5 21 C-7 30, -24 21, -21 7 C-30 -2, -26 -9, -23 -10 Z" fill="#F4EDE5" stroke="#C9B296" stroke-width="1"/>
+          <path d="M-14 -7 C-18 -16, -3 -19, 3 -12 C12 -18, 19 -9, 14 0 C19 9, 10 16, 2 13 C-7 18, -16 12, -13 3 Z" fill="#E4D4C3" stroke="#B89E82" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4" fill="#8C6D46"/>
         </g>
-        <!-- Bunga Kedua Cokelat Hangat -->
-        <g transform="translate(88, 22)">
-          <circle cx="0" cy="0" r="24" fill="#D9C3AE"/>
-          <path d="M-18 -8 C-22 -20, -4 -24, 4 -15 C14 -22, 24 -12, 18 0 C24 10, 14 20, 2 16 C-8 22, -20 14, -18 -8 Z" fill="#E6D5C3" stroke="#B89B7E" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="6" fill="#A68565"/>
+        <!-- Bunga Kedua -->
+        <g transform="translate(78, 19)">
+          <circle cx="0" cy="0" r="21" fill="#D9C3AE"/>
+          <path d="M-16 -7 C-19 -17, -3 -21, 3 -13 C12 -19, 21 -10, 16 0 C21 9, 12 17, 2 14 C-7 19, -17 12, -16 -7 Z" fill="#EADBC8" stroke="#A68967" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="5" fill="#8C6D46"/>
         </g>
-        <!-- Bunga Ketiga Sentuhan Blush Lembut -->
-        <g transform="translate(22, 96)">
-          <circle cx="0" cy="0" r="22" fill="#EAD6D3"/>
-          <path d="M-16 -6 C-20 -16, -4 -20, 3 -12 C12 -18, 20 -10, 15 0 C20 8, 12 16, 2 13 C-6 18, -18 12, -16 -6 Z" fill="#F3E5E3" stroke="#CFAFA9" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="5" fill="#B58E86"/>
+        <!-- Bunga Ketiga -->
+        <g transform="translate(19, 86)">
+          <circle cx="0" cy="0" r="19" fill="#E8D6D1"/>
+          <path d="M-14 -5 C-17 -14, -3 -17, 3 -10 C10 -16, 17 -9, 13 0 C17 7, 10 14, 2 11 C-5 16, -16 10, -14 -5 Z" fill="#F4E8E5" stroke="#C9ADA6" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4.5" fill="#9E7E74"/>
         </g>
       </svg>
 
-      <!-- Ornamen Bunga Sudut Kanan Bawah (Diperkecil & Rapat ke Sudut agar Tidak Menabrak Teks) -->
-      <svg class="absolute -bottom-3 -right-3 w-28 h-28 sm:w-36 sm:h-36 opacity-75 pointer-events-none select-none rotate-180" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M25 145 C55 125, 85 120, 125 130 C95 142, 65 148, 25 145 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M25 145 C65 136, 95 134, 125 130" stroke="#B8925A" stroke-width="0.9"/>
-        <path d="M90 25 C115 45, 145 50, 180 42 C152 60, 125 62, 90 25 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M12 195 Q22 145 45 105" stroke="#9B7B5B" stroke-width="1.5" stroke-linecap="round"/>
-        <ellipse cx="22" cy="175" rx="6" ry="15" transform="rotate(20 22 175)" fill="#C9AE93" opacity="0.8"/>
-        <ellipse cx="34" cy="148" rx="6" ry="14" transform="rotate(35 34 148)" fill="#B59475" opacity="0.75"/>
-        <ellipse cx="14" cy="152" rx="5" ry="12" transform="rotate(-15 14 152)" fill="#D8C3AE" opacity="0.85"/>
-        <path d="M40 75 Q85 60 115 88 Q75 102 40 75 Z" fill="#DCD6D0" opacity="0.75"/>
-        <path d="M110 25 Q150 32 190 20" stroke="#8C7A6B" stroke-width="1.2"/>
-        <circle cx="152" cy="36" r="4.5" fill="#A38970"/>
-        <circle cx="163" cy="34" r="4" fill="#BFA892"/>
-        <circle cx="192" cy="20" r="4.5" fill="#9E8267"/>
-        <g transform="translate(36, 36)">
-          <circle cx="0" cy="0" r="34" fill="#E8DDD2"/>
-          <path d="M-26 -12 C-32 -28, -8 -36, 4 -24 C18 -34, 34 -20, 26 -4 C36 10, 22 28, 6 24 C-8 34, -28 24, -24 8 C-34 -2, -30 -10, -26 -12 Z" fill="#F2EAE1" stroke="#D1BFA9" stroke-width="1"/>
-          <path d="M-16 -8 C-20 -18, -4 -22, 4 -14 C14 -20, 22 -10, 16 0 C22 10, 12 18, 2 15 C-8 20, -18 14, -15 4 Z" fill="#E2D2C1" stroke="#C2AB92" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="4" fill="#9E7E5E"/>
+      <!-- Ornamen Bunga Sudut Kanan Bawah (Proporsional & Rapat ke Pojok) -->
+      <svg class="absolute -bottom-2 -right-2 w-24 h-24 sm:w-32 sm:h-32 opacity-70 pointer-events-none select-none rotate-180" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 135 C46 118, 74 114, 110 122 C84 134, 56 138, 18 135 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M80 18 C102 36, 130 40, 162 34 C136 50, 112 52, 80 18 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M10 175 Q18 132 38 96" stroke="#8C6D46" stroke-width="1.3" stroke-linecap="round"/>
+        <ellipse cx="18" cy="158" rx="5" ry="13" transform="rotate(20 18 158)" fill="#C9B296" opacity="0.75"/>
+        <ellipse cx="29" cy="134" rx="5" ry="12" transform="rotate(34 29 134)" fill="#B59876" opacity="0.7"/>
+        <path d="M35 66 Q76 54 102 78 Q66 90 35 66 Z" fill="#DDD5CC" opacity="0.75"/>
+        <circle cx="136" cy="30" r="4" fill="#A38665"/>
+        <circle cx="147" cy="28" r="3.5" fill="#C4AE94"/>
+        <g transform="translate(32, 32)">
+          <circle cx="0" cy="0" r="30" fill="#E8DDD2"/>
+          <path d="M-23 -10 C-28 -24, -7 -32, 3 -21 C16 -30, 30 -18, 23 -3 C32 9, 19 24, 5 21 C-7 30, -24 21, -21 7 C-30 -2, -26 -9, -23 -10 Z" fill="#F4EDE5" stroke="#C9B296" stroke-width="1"/>
+          <path d="M-14 -7 C-18 -16, -3 -19, 3 -12 C12 -18, 19 -9, 14 0 C19 9, 10 16, 2 13 C-7 18, -16 12, -13 3 Z" fill="#E4D4C3" stroke="#B89E82" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4" fill="#8C6D46"/>
         </g>
-        <g transform="translate(88, 22)">
-          <circle cx="0" cy="0" r="24" fill="#D9C3AE"/>
-          <path d="M-18 -8 C-22 -20, -4 -24, 4 -15 C14 -22, 24 -12, 18 0 C24 10, 14 20, 2 16 C-8 22, -20 14, -18 -8 Z" fill="#E6D5C3" stroke="#B89B7E" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="6" fill="#A68565"/>
+        <g transform="translate(78, 19)">
+          <circle cx="0" cy="0" r="21" fill="#D9C3AE"/>
+          <path d="M-16 -7 C-19 -17, -3 -21, 3 -13 C12 -19, 21 -10, 16 0 C21 9, 12 17, 2 14 C-7 19, -17 12, -16 -7 Z" fill="#EADBC8" stroke="#A68967" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="5" fill="#8C6D46"/>
         </g>
-        <g transform="translate(22, 96)">
-          <circle cx="0" cy="0" r="22" fill="#EAD6D3"/>
-          <path d="M-16 -6 C-20 -16, -4 -20, 3 -12 C12 -18, 20 -10, 15 0 C20 8, 12 16, 2 13 C-6 18, -18 12, -16 -6 Z" fill="#F3E5E3" stroke="#CFAFA9" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="5" fill="#B58E86"/>
+        <g transform="translate(19, 86)">
+          <circle cx="0" cy="0" r="19" fill="#E8D6D1"/>
+          <path d="M-14 -5 C-17 -14, -3 -17, 3 -10 C10 -16, 17 -9, 13 0 C17 7, 10 14, 2 11 C-5 16, -16 10, -14 -5 Z" fill="#F4E8E5" stroke="#C9ADA6" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4.5" fill="#9E7E74"/>
         </g>
       </svg>
 
       <!-- Garis Ornamen Sisi Kiri & Kanan -->
-      <div class="hidden sm:flex flex-col items-center justify-center absolute left-6 top-1/2 -translate-y-1/2 h-64 pointer-events-none">
-        <div class="w-[1px] h-28 side-ornament-line"></div>
-        <div class="w-2 h-2 rotate-45 border border-brown-gold my-1"></div>
-        <div class="w-[1px] h-28 side-ornament-line"></div>
+      <div class="hidden sm:flex flex-col items-center justify-center absolute left-5 top-1/2 -translate-y-1/2 h-56 pointer-events-none">
+        <div class="w-[1px] h-24 side-line"></div>
+        <div class="w-1.5 h-1.5 rotate-45 border border-brown-gold my-1.5"></div>
+        <div class="w-[1px] h-24 side-line"></div>
       </div>
-      <div class="hidden sm:flex flex-col items-center justify-center absolute right-6 top-1/2 -translate-y-1/2 h-64 pointer-events-none">
-        <div class="w-[1px] h-28 side-ornament-line"></div>
-        <div class="w-2 h-2 rotate-45 border border-brown-gold my-1"></div>
-        <div class="w-[1px] h-28 side-ornament-line"></div>
+      <div class="hidden sm:flex flex-col items-center justify-center absolute right-5 top-1/2 -translate-y-1/2 h-56 pointer-events-none">
+        <div class="w-[1px] h-24 side-line"></div>
+        <div class="w-1.5 h-1.5 rotate-45 border border-brown-gold my-1.5"></div>
+        <div class="w-[1px] h-24 side-line"></div>
       </div>
 
-      <!-- Bagian Atas Cover: Judul UNDANGAN & Pil Tanggal -->
-      <div class="relative z-10 mt-6 sm:mt-8 w-full flex flex-col items-center">
-        <h1 class="font-display text-4xl sm:text-5xl tracking-[0.08em] text-brown-dark font-normal">
+      <!-- Bagian Atas: Judul UNDANGAN & Badge Tanggal -->
+      <header class="relative z-10 mt-4 sm:mt-6 w-full flex flex-col items-center">
+        <h1 class="font-display text-4xl sm:text-5xl tracking-[0.14em] text-brown-dark font-semibold uppercase">
           UNDANGAN
         </h1>
-        <div class="mt-4 px-6 py-1.5 rounded-full bg-cream-pill border border-cream-border/60 shadow-xs">
-          <p class="text-sm sm:text-base tracking-[0.14em] font-semibold text-brown-dark uppercase">
+        <div class="mt-4 px-5 py-1.5 rounded-full bg-cream-box/85 border border-cream-boxBorder shadow-2xs">
+          <p class="text-xs sm:text-sm tracking-[0.14em] font-semibold text-brown-dark uppercase">
             MINGGU, 20 DESEMBER 2026
           </p>
         </div>
+      </header>
+
+      <!-- Bagian Tengah: Nama Kedua Mempelai (Tanpa foto & tanpa lingkaran) -->
+      <div class="relative z-10 my-7 w-full flex flex-col items-center">
+        <div class="w-20 h-[1px] bg-brown-gold/60 mb-6"></div>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-[0.06em] text-brown-dark uppercase leading-snug">
+          PUTRI RANI SAPITRI
+        </h2>
+        <span class="font-display text-2xl sm:text-3xl italic text-brown-gold my-1.5">&amp;</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-[0.06em] text-brown-dark uppercase leading-snug">
+          ASEP AHMAD NURODIN
+        </h2>
+        <div class="w-20 h-[1px] bg-brown-gold/60 mt-6"></div>
       </div>
 
-      <!-- Bagian Tengah Cover: Nama Mempelai (Tanpa Foto & Tanpa Lingkaran) -->
-      <div class="relative z-10 my-8 w-full flex flex-col items-center">
-        <div class="w-16 h-[1px] bg-brown-gold/50 mb-6"></div>
-        <h2 class="font-display text-3xl sm:text-4xl text-brown-dark tracking-wide leading-snug">
-          Putri Rani Sapitri
-        </h2>
-        <span class="font-display text-2xl sm:text-3xl text-brown-gold my-2">&amp;</span>
-        <h2 class="font-display text-3xl sm:text-4xl text-brown-dark tracking-wide leading-snug">
-          Asep Ahmad Nurodin
-        </h2>
-        <div class="w-16 h-[1px] bg-brown-gold/50 mt-6"></div>
-      </div>
-
-      <!-- Bagian Bawah Cover: Kotak Nama Tamu (Otomatis dari ?to= & Bisa Diedit Langsung) -->
-      <div class="relative z-10 mb-2 sm:mb-4 w-full max-w-sm flex flex-col items-center">
-        <p class="text-sm sm:text-base tracking-[0.12em] uppercase text-brown-dark font-semibold leading-relaxed">
-          KEPADA YTH.<br />BAPAK/IBU/SAUDARA/I :
+      <!-- Bagian Bawah: Penerima Tamu & Tombol Buka Detail -->
+      <div class="relative z-10 w-full max-w-sm flex flex-col items-center">
+        <p class="text-xs sm:text-sm tracking-[0.14em] uppercase text-brown-dark font-semibold leading-relaxed">
+          KEPADA YTH.<br />
+          BAPAK/IBU/SAUDARA/I :
         </p>
 
-        <!-- Kotak Krem Nama Tamu (Ketuk 3x juga dapat membuka panel generator) -->
-        <div id="guestBoxContainer" class="mt-3 w-full bg-cream-box/90 border border-cream-border rounded-2xl px-5 py-5 shadow-inner relative group transition-all hover:border-brown-gold">
-          <div 
-            id="guestNameDisplay" 
-            contenteditable="true" 
+        <!-- Kotak Krem Nama Tamu -->
+        <div id="guest-box-wrapper" class="mt-3 w-full bg-cream-box/70 border border-cream-boxBorder rounded-2xl px-5 py-4 shadow-inner transition-colors">
+          <div
+            id="guest-name-display"
+            contenteditable="true"
             spellcheck="false"
             role="textbox"
             aria-label="Nama Tamu Undangan"
-            title="Klik untuk mengedit nama tamu secara langsung"
-            class="editable-guest font-serif text-xl sm:text-2xl font-bold text-brown-dark min-h-[2rem] flex items-center justify-center break-words px-2 cursor-text"
+            class="editable-box font-display text-xl sm:text-2xl font-bold text-brown-dark min-h-[2rem] flex items-center justify-center break-words px-2"
           >
             Tamu Undangan
           </div>
-          
-          <!-- Petunjuk kecil edit (hilang saat cetak) -->
-          <div class="no-print mt-1.5 flex items-center justify-center gap-1 text-[11px] font-sans text-brown-light/85">
-            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+          <!-- Petunjuk Edit (Otomatis disembunyikan jika URL memiliki ?to=) -->
+          <p id="edit-hint-text" class="no-print mt-1.5 text-[11px] text-brown-gold flex items-center justify-center gap-1">
+            <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
             </svg>
-            <span>Klik nama di atas untuk mengubah langsung</span>
-          </div>
+            <span>Ketuk nama di atas untuk mengubah langsung</span>
+          </p>
         </div>
 
-        <!-- Tombol Cepat Buka Halaman 2 -->
-        <button onclick="scrollToContent()" class="no-print mt-5 inline-flex items-center gap-2 px-5 py-2 rounded-full bg-brown-dark text-cream-bg text-xs font-sans font-medium tracking-wider uppercase hover:bg-brown-medium transition-all shadow-sm cursor-pointer">
-          <span>Buka Detail Undangan</span>
-          <svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <!-- Tombol Smooth Scroll ke Halaman 2 -->
+        <a
+          href="#page-details"
+          class="no-print mt-5 inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-brown-dark text-cream-card text-xs tracking-[0.12em] font-semibold uppercase hover:bg-brown-medium active:scale-95 transition-all shadow-sm no-underline"
+        >
+          <span>BUKA DETAIL UNDANGAN</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
           </svg>
-        </button>
+        </a>
 
-        <p class="mt-5 px-4 text-[11px] sm:text-xs tracking-[0.12em] uppercase text-brown-medium leading-relaxed">
+        <!-- Catatan Kaki -->
+        <p class="mt-5 px-2 text-[10px] sm:text-[11px] tracking-[0.12em] uppercase text-brown-medium leading-relaxed">
           MOHON MAAF APABILA ADA<br />
           KESALAHAN DALAM PENULISAN<br />
           NAMA DAN GELAR
@@ -303,199 +271,180 @@
       </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- HALAMAN 2: ISI & DETAIL ACARA              -->
-    <!-- ========================================== -->
-    <section id="pageContent" class="invitation-sheet w-full min-h-[780px] sm:min-h-[840px] rounded-2xl border border-cream-border/70 px-6 sm:px-12 pt-16 pb-20 flex flex-col justify-between items-center text-center animate-fade-up">
-      
-      <!-- Ornamen Bunga Sudut Kiri Atas (Diperkecil & Rapat ke Sudut agar Bersih dari Basmalah) -->
-      <svg class="absolute -top-3 -left-3 w-28 h-28 sm:w-36 sm:h-36 opacity-75 pointer-events-none select-none" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M25 145 C55 125, 85 120, 125 130 C95 142, 65 148, 25 145 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M90 25 C115 45, 145 50, 180 42 C152 60, 125 62, 90 25 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M12 195 Q22 145 45 105" stroke="#9B7B5B" stroke-width="1.5" stroke-linecap="round"/>
-        <ellipse cx="22" cy="175" rx="6" ry="15" transform="rotate(20 22 175)" fill="#C9AE93" opacity="0.8"/>
-        <ellipse cx="34" cy="148" rx="6" ry="14" transform="rotate(35 34 148)" fill="#B59475" opacity="0.75"/>
-        <path d="M40 75 Q85 60 115 88 Q75 102 40 75 Z" fill="#DCD6D0" opacity="0.75"/>
-        <circle cx="152" cy="36" r="4.5" fill="#A38970"/>
-        <circle cx="163" cy="34" r="4" fill="#BFA892"/>
-        <g transform="translate(36, 36)">
-          <circle cx="0" cy="0" r="34" fill="#E8DDD2"/>
-          <path d="M-26 -12 C-32 -28, -8 -36, 4 -24 C18 -34, 34 -20, 26 -4 C36 10, 22 28, 6 24 C-8 34, -28 24, -24 8 C-34 -2, -30 -10, -26 -12 Z" fill="#F2EAE1" stroke="#D1BFA9" stroke-width="1"/>
-          <path d="M-16 -8 C-20 -18, -4 -22, 4 -14 C14 -20, 22 -10, 16 0 C22 10, 12 18, 2 15 C-8 20, -18 14, -15 4 Z" fill="#E2D2C1" stroke="#C2AB92" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="4" fill="#9E7E5E"/>
+    <!-- ===================================================== -->
+    <!-- HALAMAN 2: DETAIL ACARA & LOKASI                      -->
+    <!-- ===================================================== -->
+    <section id="page-details" class="invitation-card w-full min-h-[760px] sm:min-h-[820px] rounded-2xl border border-cream-border px-6 sm:px-11 pt-14 pb-16 flex flex-col justify-between items-center text-center animate-card">
+
+      <!-- Ornamen Bunga Sudut Kiri Atas -->
+      <svg class="absolute -top-2 -left-2 w-24 h-24 sm:w-32 sm:h-32 opacity-70 pointer-events-none select-none" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 135 C46 118, 74 114, 110 122 C84 134, 56 138, 18 135 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M80 18 C102 36, 130 40, 162 34 C136 50, 112 52, 80 18 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M10 175 Q18 132 38 96" stroke="#8C6D46" stroke-width="1.3" stroke-linecap="round"/>
+        <ellipse cx="18" cy="158" rx="5" ry="13" transform="rotate(20 18 158)" fill="#C9B296" opacity="0.75"/>
+        <ellipse cx="29" cy="134" rx="5" ry="12" transform="rotate(34 29 134)" fill="#B59876" opacity="0.7"/>
+        <path d="M35 66 Q76 54 102 78 Q66 90 35 66 Z" fill="#DDD5CC" opacity="0.75"/>
+        <circle cx="136" cy="30" r="4" fill="#A38665"/>
+        <circle cx="147" cy="28" r="3.5" fill="#C4AE94"/>
+        <g transform="translate(32, 32)">
+          <circle cx="0" cy="0" r="30" fill="#E8DDD2"/>
+          <path d="M-23 -10 C-28 -24, -7 -32, 3 -21 C16 -30, 30 -18, 23 -3 C32 9, 19 24, 5 21 C-7 30, -24 21, -21 7 C-30 -2, -26 -9, -23 -10 Z" fill="#F4EDE5" stroke="#C9B296" stroke-width="1"/>
+          <path d="M-14 -7 C-18 -16, -3 -19, 3 -12 C12 -18, 19 -9, 14 0 C19 9, 10 16, 2 13 C-7 18, -16 12, -13 3 Z" fill="#E4D4C3" stroke="#B89E82" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4" fill="#8C6D46"/>
         </g>
-        <g transform="translate(88, 22)">
-          <circle cx="0" cy="0" r="24" fill="#D9C3AE"/>
-          <path d="M-18 -8 C-22 -20, -4 -24, 4 -15 C14 -22, 24 -12, 18 0 C24 10, 14 20, 2 16 C-8 22, -20 14, -18 -8 Z" fill="#E6D5C3" stroke="#B89B7E" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="6" fill="#A68565"/>
+        <g transform="translate(78, 19)">
+          <circle cx="0" cy="0" r="21" fill="#D9C3AE"/>
+          <path d="M-16 -7 C-19 -17, -3 -21, 3 -13 C12 -19, 21 -10, 16 0 C21 9, 12 17, 2 14 C-7 19, -17 12, -16 -7 Z" fill="#EADBC8" stroke="#A68967" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="5" fill="#8C6D46"/>
         </g>
-        <g transform="translate(22, 96)">
-          <circle cx="0" cy="0" r="22" fill="#EAD6D3"/>
-          <path d="M-16 -6 C-20 -16, -4 -20, 3 -12 C12 -18, 20 -10, 15 0 C20 8, 12 16, 2 13 C-6 18, -18 12, -16 -6 Z" fill="#F3E5E3" stroke="#CFAFA9" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="5" fill="#B58E86"/>
+        <g transform="translate(19, 86)">
+          <circle cx="0" cy="0" r="19" fill="#E8D6D1"/>
+          <path d="M-14 -5 C-17 -14, -3 -17, 3 -10 C10 -16, 17 -9, 13 0 C17 7, 10 14, 2 11 C-5 16, -16 10, -14 -5 Z" fill="#F4E8E5" stroke="#C9ADA6" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4.5" fill="#9E7E74"/>
         </g>
       </svg>
 
-      <!-- Ornamen Bunga Sudut Kanan Bawah (Diperkecil & Rapat ke Sudut agar Tidak Menabrak Teks Keluarga) -->
-      <svg class="absolute -bottom-3 -right-3 w-28 h-28 sm:w-36 sm:h-36 opacity-75 pointer-events-none select-none rotate-180" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M25 145 C55 125, 85 120, 125 130 C95 142, 65 148, 25 145 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M90 25 C115 45, 145 50, 180 42 C152 60, 125 62, 90 25 Z" stroke="#B8925A" stroke-width="1.2" fill="rgba(232,215,195,0.2)"/>
-        <path d="M12 195 Q22 145 45 105" stroke="#9B7B5B" stroke-width="1.5" stroke-linecap="round"/>
-        <ellipse cx="22" cy="175" rx="6" ry="15" transform="rotate(20 22 175)" fill="#C9AE93" opacity="0.8"/>
-        <ellipse cx="34" cy="148" rx="6" ry="14" transform="rotate(35 34 148)" fill="#B59475" opacity="0.75"/>
-        <path d="M40 75 Q85 60 115 88 Q75 102 40 75 Z" fill="#DCD6D0" opacity="0.75"/>
-        <circle cx="152" cy="36" r="4.5" fill="#A38970"/>
-        <circle cx="163" cy="34" r="4" fill="#BFA892"/>
-        <g transform="translate(36, 36)">
-          <circle cx="0" cy="0" r="34" fill="#E8DDD2"/>
-          <path d="M-26 -12 C-32 -28, -8 -36, 4 -24 C18 -34, 34 -20, 26 -4 C36 10, 22 28, 6 24 C-8 34, -28 24, -24 8 C-34 -2, -30 -10, -26 -12 Z" fill="#F2EAE1" stroke="#D1BFA9" stroke-width="1"/>
-          <path d="M-16 -8 C-20 -18, -4 -22, 4 -14 C14 -20, 22 -10, 16 0 C22 10, 12 18, 2 15 C-8 20, -18 14, -15 4 Z" fill="#E2D2C1" stroke="#C2AB92" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="4" fill="#9E7E5E"/>
+      <!-- Ornamen Bunga Sudut Kanan Bawah -->
+      <svg class="absolute -bottom-2 -right-2 w-24 h-24 sm:w-32 sm:h-32 opacity-70 pointer-events-none select-none rotate-180" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 135 C46 118, 74 114, 110 122 C84 134, 56 138, 18 135 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M80 18 C102 36, 130 40, 162 34 C136 50, 112 52, 80 18 Z" stroke="#8C6D46" stroke-width="1.1" fill="rgba(234,219,200,0.22)"/>
+        <path d="M10 175 Q18 132 38 96" stroke="#8C6D46" stroke-width="1.3" stroke-linecap="round"/>
+        <ellipse cx="18" cy="158" rx="5" ry="13" transform="rotate(20 18 158)" fill="#C9B296" opacity="0.75"/>
+        <ellipse cx="29" cy="134" rx="5" ry="12" transform="rotate(34 29 134)" fill="#B59876" opacity="0.7"/>
+        <path d="M35 66 Q76 54 102 78 Q66 90 35 66 Z" fill="#DDD5CC" opacity="0.75"/>
+        <circle cx="136" cy="30" r="4" fill="#A38665"/>
+        <circle cx="147" cy="28" r="3.5" fill="#C4AE94"/>
+        <g transform="translate(32, 32)">
+          <circle cx="0" cy="0" r="30" fill="#E8DDD2"/>
+          <path d="M-23 -10 C-28 -24, -7 -32, 3 -21 C16 -30, 30 -18, 23 -3 C32 9, 19 24, 5 21 C-7 30, -24 21, -21 7 C-30 -2, -26 -9, -23 -10 Z" fill="#F4EDE5" stroke="#C9B296" stroke-width="1"/>
+          <path d="M-14 -7 C-18 -16, -3 -19, 3 -12 C12 -18, 19 -9, 14 0 C19 9, 10 16, 2 13 C-7 18, -16 12, -13 3 Z" fill="#E4D4C3" stroke="#B89E82" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4" fill="#8C6D46"/>
         </g>
-        <g transform="translate(88, 22)">
-          <circle cx="0" cy="0" r="24" fill="#D9C3AE"/>
-          <path d="M-18 -8 C-22 -20, -4 -24, 4 -15 C14 -22, 24 -12, 18 0 C24 10, 14 20, 2 16 C-8 22, -20 14, -18 -8 Z" fill="#E6D5C3" stroke="#B89B7E" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="6" fill="#A68565"/>
+        <g transform="translate(78, 19)">
+          <circle cx="0" cy="0" r="21" fill="#D9C3AE"/>
+          <path d="M-16 -7 C-19 -17, -3 -21, 3 -13 C12 -19, 21 -10, 16 0 C21 9, 12 17, 2 14 C-7 19, -17 12, -16 -7 Z" fill="#EADBC8" stroke="#A68967" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="5" fill="#8C6D46"/>
         </g>
-        <g transform="translate(22, 96)">
-          <circle cx="0" cy="0" r="22" fill="#EAD6D3"/>
-          <path d="M-16 -6 C-20 -16, -4 -20, 3 -12 C12 -18, 20 -10, 15 0 C20 8, 12 16, 2 13 C-6 18, -18 12, -16 -6 Z" fill="#F3E5E3" stroke="#CFAFA9" stroke-width="0.9"/>
-          <circle cx="0" cy="0" r="5" fill="#B58E86"/>
+        <g transform="translate(19, 86)">
+          <circle cx="0" cy="0" r="19" fill="#E8D6D1"/>
+          <path d="M-14 -5 C-17 -14, -3 -17, 3 -10 C10 -16, 17 -9, 13 0 C17 7, 10 14, 2 11 C-5 16, -16 10, -14 -5 Z" fill="#F4E8E5" stroke="#C9ADA6" stroke-width="0.9"/>
+          <circle cx="0" cy="0" r="4.5" fill="#9E7E74"/>
         </g>
       </svg>
 
       <!-- Garis Ornamen Sisi Kiri & Kanan -->
-      <div class="hidden sm:flex flex-col items-center justify-center absolute left-6 top-1/2 -translate-y-1/2 h-64 pointer-events-none">
-        <div class="w-[1px] h-28 side-ornament-line"></div>
-        <div class="w-2 h-2 rotate-45 border border-brown-gold my-1"></div>
-        <div class="w-[1px] h-28 side-ornament-line"></div>
+      <div class="hidden sm:flex flex-col items-center justify-center absolute left-5 top-1/2 -translate-y-1/2 h-56 pointer-events-none">
+        <div class="w-[1px] h-24 side-line"></div>
+        <div class="w-1.5 h-1.5 rotate-45 border border-brown-gold my-1.5"></div>
+        <div class="w-[1px] h-24 side-line"></div>
       </div>
-      <div class="hidden sm:flex flex-col items-center justify-center absolute right-6 top-1/2 -translate-y-1/2 h-64 pointer-events-none">
-        <div class="w-[1px] h-28 side-ornament-line"></div>
-        <div class="w-2 h-2 rotate-45 border border-brown-gold my-1"></div>
-        <div class="w-[1px] h-28 side-ornament-line"></div>
+      <div class="hidden sm:flex flex-col items-center justify-center absolute right-5 top-1/2 -translate-y-1/2 h-56 pointer-events-none">
+        <div class="w-[1px] h-24 side-line"></div>
+        <div class="w-1.5 h-1.5 rotate-45 border border-brown-gold my-1.5"></div>
+        <div class="w-[1px] h-24 side-line"></div>
       </div>
 
-      <!-- Bagian Atas Halaman 2: Basmalah & Salam Pembuka KBBI -->
-      <div class="relative z-10 mt-4 sm:mt-6 w-full flex flex-col items-center">
-        <!-- Kaligrafi Basmalah -->
-        <p class="text-2xl sm:text-3xl text-brown-dark font-semibold mb-4 select-none" dir="rtl" lang="ar">
-          بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+      <!-- Pembuka: Basmalah & Salam Sesuai KBBI -->
+      <div class="relative z-10 mt-2 sm:mt-4 w-full flex flex-col items-center">
+        <p class="font-arabic text-2xl sm:text-3xl text-brown-dark font-bold mb-3 select-none" dir="rtl" lang="ar">
+          بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
         </p>
 
-        <!-- Salam Sesuai KBBI -->
-        <p class="italic text-base sm:text-lg font-semibold text-brown-dark">
+        <p class="italic text-sm sm:text-base font-medium text-brown-dark">
           Assalamualaikum warahmatullahi wabarakatuh
         </p>
 
-        <p class="mt-3 text-sm sm:text-base text-brown-medium max-w-md leading-relaxed">
+        <p class="mt-3 text-xs sm:text-sm text-brown-medium max-w-md leading-relaxed">
           Dengan ini kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada pernikahan putra dan putri kami:
         </p>
       </div>
 
-      <!-- Bagian Tengah Halaman 2: Data Kedua Mempelai -->
-      <div class="relative z-10 my-6 w-full flex flex-col items-center">
-        <!-- Mempelai Wanita -->
-        <div class="w-full">
-          <h2 class="font-display text-2xl sm:text-3xl text-brown-dark tracking-wide">
+      <!-- Data Mempelai Lengkap -->
+      <div class="relative z-10 my-5 w-full flex flex-col items-center">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-brown-dark tracking-wide">
             Putri Rani Sapitri
           </h2>
-          <p class="mt-1 text-sm sm:text-base text-brown-medium">
+          <p class="mt-1 text-xs sm:text-sm text-brown-medium leading-relaxed">
             Putri bungsu dari Bapak Ujang Sulaeman dan Ibu Masrohah
           </p>
         </div>
 
-        <!-- Simbol Penghubung -->
-        <div class="my-3 font-display text-3xl sm:text-4xl text-brown-gold">
-          &amp;
-        </div>
+        <span class="my-2.5 font-display text-2xl sm:text-3xl italic text-brown-gold">&amp;</span>
 
-        <!-- Mempelai Pria -->
-        <div class="w-full">
-          <h2 class="font-display text-2xl sm:text-3xl text-brown-dark tracking-wide">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-brown-dark tracking-wide">
             Asep Ahmad Nurodin
           </h2>
-          <p class="mt-1 text-sm sm:text-base text-brown-medium">
+          <p class="mt-1 text-xs sm:text-sm text-brown-medium leading-relaxed">
             Putra pertama dari Bapak Eman Sulaeman dan Ibu Iis Mayasari
           </p>
         </div>
       </div>
 
-      <!-- Bagian Detail Acara: Tanggal, Waktu, Lokasi & Tombol Google Maps -->
+      <!-- Detail Waktu, Tempat & Google Maps Interaktif -->
       <div class="relative z-10 my-2 w-full max-w-md flex flex-col items-center">
-        <p class="text-sm sm:text-base text-brown-medium mb-4">
+        <p class="text-xs sm:text-sm text-brown-medium mb-3">
           Yang insya Allah akan dilaksanakan pada:
         </p>
 
-        <!-- Blok Tanggal Bergaya Editorial (Seperti Referensi) -->
-        <div class="flex items-center justify-center gap-4 py-2 px-6 border-y border-cream-border/80">
-          <span class="text-5xl sm:text-6xl font-semibold text-brown-dark leading-none">
-            20
-          </span>
-          <div class="w-[1.5px] h-12 bg-brown-dark/70"></div>
-          <div class="text-left text-base sm:text-lg leading-tight font-medium text-brown-dark">
-            <div class="font-semibold">Minggu</div>
-            <div>Desember</div>
-            <div>2026</div>
-          </div>
-        </div>
-
-        <!-- Waktu -->
-        <p class="mt-3 text-base sm:text-lg font-semibold text-brown-dark">
-          Pukul 08.00 WIB – Selesai
-        </p>
-
-        <!-- Alamat Lengkap -->
-        <div class="mt-3 px-2">
-          <p class="text-xs uppercase tracking-[0.16em] text-brown-gold font-sans font-semibold mb-1">
-            Bertempat di
+        <div class="w-full py-3 px-4 rounded-2xl bg-cream-box/45 border border-cream-border">
+          <p class="font-display text-lg sm:text-xl font-bold text-brown-dark">
+            Minggu, 20 Desember 2026
           </p>
-          <p class="text-sm sm:text-base text-brown-dark font-medium leading-relaxed">
-            Kp. Cirumput RT 005 RW 003 Desa Cirumput<br />
-            Kec. Cugenang Kab. Cianjur
+          <p class="mt-1 text-xs sm:text-sm font-medium text-brown-medium">
+            Pukul 08.00 WIB – Selesai
           </p>
         </div>
 
-        <!-- Tombol & Tautan Google Maps yang Dapat Diklik -->
+        <div class="mt-4 px-2">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-brown-gold font-semibold mb-1">
+            BERTEMPAT DI
+          </p>
+          <p class="text-xs sm:text-sm text-brown-dark font-medium leading-relaxed">
+            Kp. Cirumput RT 005 RW 003 Desa Cirumput,<br />
+            Kec. Cugenang, Kab. Cianjur
+          </p>
+        </div>
+
+        <!-- Tombol & Tautan Google Maps yang Dapat Langsung Diklik -->
         <div class="mt-4 flex flex-col items-center">
-          <a 
-            href="https://maps.app.goo.gl/ww8ZbFvEHqbys5d67" 
-            target="_blank" 
+          <a
+            href="https://maps.app.goo.gl/ww8ZbFvEHqbys5d67"
+            target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brown-dark text-cream-bg hover:bg-brown-medium active:scale-95 transition-all shadow-md text-xs sm:text-sm font-sans font-semibold tracking-wide"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-brown-dark text-cream-card hover:bg-brown-medium active:scale-95 transition-all shadow-sm text-xs font-semibold tracking-wide no-underline"
           >
             <svg class="w-4 h-4 text-cream-box shrink-0" fill="currentColor" viewBox="0 0 20 20">
               <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
             </svg>
             <span>Buka Lokasi di Google Maps</span>
-            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg class="w-3.5 h-3.5 opacity-80 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
             </svg>
           </a>
-          <a 
-            href="https://maps.app.goo.gl/ww8ZbFvEHqbys5d67" 
-            target="_blank" 
+          <a
+            href="https://maps.app.goo.gl/ww8ZbFvEHqbys5d67"
+            target="_blank"
             rel="noopener noreferrer"
-            class="mt-1.5 text-[11px] font-sans text-brown-light underline hover:text-brown-dark transition-colors break-all"
+            class="mt-1.5 text-[11px] text-brown-gold underline hover:text-brown-dark transition-colors break-all"
           >
             https://maps.app.goo.gl/ww8ZbFvEHqbys5d67
           </a>
         </div>
       </div>
 
-      <!-- Bagian Bawah Halaman 2: Salam Penutup KBBI & Keluarga yang Berbahagia -->
-      <div class="relative z-10 mt-6 mb-2 w-full flex flex-col items-center">
-        <!-- Salam Penutup Sesuai KBBI -->
-        <p class="italic text-base sm:text-lg font-semibold text-brown-dark">
+      <!-- Penutup: Salam KBBI & Keluarga yang Berbahagia -->
+      <footer class="relative z-10 mt-5 w-full flex flex-col items-center">
+        <p class="italic text-sm sm:text-base font-medium text-brown-dark">
           Wassalamualaikum warahmatullahi wabarakatuh
         </p>
 
-        <p class="mt-2 text-sm sm:text-base text-brown-medium">
+        <p class="mt-2.5 text-xs sm:text-sm text-brown-medium">
           Kami yang Berbahagia,
         </p>
 
-        <!-- Dua Kolom Keluarga Besar -->
-        <div class="mt-3 w-full grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 text-sm sm:text-base text-brown-dark font-medium pt-2 px-3">
+        <div class="mt-3 w-full grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-brown-dark pt-2 px-1">
           <div class="px-2">
             <p class="font-semibold">Kel. Besar Bapak Ujang Sulaeman</p>
             <p>&amp; Ibu Masrohah</p>
@@ -505,152 +454,21 @@
             <p>&amp; Ibu Iis Mayasari</p>
           </div>
         </div>
-      </div>
-
+      </footer>
     </section>
 
   </main>
 
-  <!-- ========================================== -->
-  <!-- MODAL PEMBUAT LINK TAMU & BAGIKAN WA       -->
-  <!-- ========================================== -->
-  <div id="generatorModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-brown-dark/50 backdrop-blur-xs p-4 overflow-y-auto">
-    <div class="bg-cream-card border border-cream-border rounded-2xl w-full max-w-md p-5 sm:p-6 shadow-2xl animate-fade-up my-auto">
-      <div class="flex items-center justify-between border-b border-cream-border pb-3">
-        <div>
-          <h3 class="font-sans text-base font-bold text-brown-dark">Pembuat Link &amp; Kirim WhatsApp</h3>
-          <p class="font-sans text-xs text-brown-light">Nama tamu otomatis terisi saat tautan dibuka</p>
-        </div>
-        <div class="flex items-center gap-1.5">
-          <button type="button" onclick="downloadHtmlFile()" title="Unduh file index.html" class="px-3 py-1.5 rounded-lg bg-cream-bg border border-cream-border text-xs font-sans font-semibold text-brown-dark hover:bg-cream-box/60 active:scale-95 transition-all cursor-pointer">
-            Unduh HTML
-          </button>
-          <button type="button" onclick="toggleGeneratorModal(false)" class="p-1.5 rounded-lg text-brown-medium hover:bg-cream-box/60 transition-colors cursor-pointer" aria-label="Tutup">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <div class="mt-4 space-y-3.5 font-sans">
-        <!-- Input Nama Tamu -->
-        <div>
-          <label for="inputGuestName" class="block text-xs font-semibold text-brown-dark mb-1">
-            1. Nama Tamu / Gelar / Keluarga:
-          </label>
-          <input 
-            type="text" 
-            id="inputGuestName" 
-            placeholder="Contoh: Bapak Budi Santoso & Keluarga"
-            oninput="updateGeneratedLink()"
-            class="w-full px-3.5 py-2 rounded-xl bg-white border border-cream-border text-sm text-brown-dark focus:outline-none focus:border-brown-gold"
-          />
-        </div>
-
-        <!-- Input Base URL (Otomatis deteksi / GitHub Pages) -->
-        <div>
-          <div class="flex items-center justify-between mb-1">
-            <label for="inputBaseUrl" class="block text-xs font-semibold text-brown-dark">
-              2. Link Dasar Website (GitHub Pages):
-            </label>
-            <button type="button" onclick="resetToGitHubPagesUrl()" class="text-[11px] font-medium text-brown-gold hover:underline cursor-pointer">
-              Pakai Link GitHub Pages
-            </button>
-          </div>
-          <input 
-            type="url" 
-            id="inputBaseUrl" 
-            oninput="updateGeneratedLink()"
-            class="w-full px-3 py-2 rounded-xl bg-white border border-cream-border text-xs text-brown-dark focus:outline-none focus:border-brown-gold"
-          />
-          <p id="previewUrlNotice" class="hidden mt-1 text-[11px] text-amber-800 bg-amber-100/80 px-2.5 py-1 rounded-lg">
-            Terdeteksi mode preview internal. Menggunakan link GitHub Pages agar dapat dibuka tamu di WhatsApp.
-          </p>
-        </div>
-
-        <!-- Output Link Lengkap (?to=) -->
-        <div>
-          <label class="block text-xs font-semibold text-brown-dark mb-1">
-            3. Tautan Khusus Tamu (<code class="text-brown-gold">?to=</code>):
-          </label>
-          <div class="flex items-center gap-2">
-            <input 
-              type="text" 
-              id="generatedUrlOutput" 
-              readonly 
-              class="w-full px-3 py-2 rounded-xl bg-cream-bg border border-cream-border text-xs text-brown-medium select-all"
-            />
-            <button type="button" onclick="copyInviteLink()" class="shrink-0 px-3.5 py-2 rounded-xl bg-brown-dark text-white text-xs font-semibold hover:bg-brown-medium transition-all cursor-pointer">
-              Salin Link
-            </button>
-          </div>
-        </div>
-
-        <!-- Pratinjau Teks Pesan WhatsApp (Fallback Manual) -->
-        <div>
-          <div class="flex items-center justify-between mb-1">
-            <label for="waMessagePreview" class="block text-xs font-semibold text-brown-dark">
-              4. Pratinjau Teks Pesan WhatsApp:
-            </label>
-            <button type="button" onclick="copyWaMessageText()" class="text-[11px] font-semibold text-brown-gold hover:text-brown-dark underline cursor-pointer">
-              Salin Teks Undangan WhatsApp
-            </button>
-          </div>
-          <textarea 
-            id="waMessagePreview" 
-            rows="4" 
-            readonly
-            class="w-full px-3 py-2 rounded-xl bg-cream-bg border border-cream-border text-[11px] leading-relaxed text-brown-dark resize-none focus:outline-none"
-          ></textarea>
-        </div>
-
-        <!-- Tombol Aksi Utama -->
-        <div class="pt-1 flex flex-col gap-2">
-          <!-- Tautan <a> Dinamis api.whatsapp.com agar tidak diblokir popup blocker / iframe -->
-          <a 
-            id="btnSendWhatsApp"
-            href="https://api.whatsapp.com/send?text="
-            target="_blank"
-            rel="noopener noreferrer"
-            onclick="handleWhatsAppClick()"
-            class="w-full py-3 px-4 rounded-xl bg-[#25D366] text-white text-xs sm:text-sm font-semibold hover:brightness-95 active:scale-[0.99] transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer no-underline"
-          >
-            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
-              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-            </svg>
-            <span>Kirim via WhatsApp</span>
-          </a>
-
-          <div class="grid grid-cols-2 gap-2">
-            <a 
-              id="btnOpenWaApp"
-              href="whatsapp://send?text="
-              onclick="handleWhatsAppClick()"
-              class="py-2.5 px-3 rounded-xl bg-cream-bg border border-cream-border text-brown-dark text-xs font-semibold hover:bg-cream-box/60 transition-all text-center no-underline flex items-center justify-center gap-1.5"
-            >
-              <span>Buka Aplikasi WA</span>
-            </a>
-            <button 
-              type="button"
-              onclick="applyToCurrentPage()" 
-              class="py-2.5 px-3 rounded-xl bg-brown-gold text-white text-xs font-semibold hover:bg-brown-medium transition-all cursor-pointer"
-            >
-              Terapkan ke Halaman
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Bilah Mengambang Pojok Kanan Bawah (Tampil saat tanpa ?to= atau dengan ?mode=edit, otomatis sembunyi saat dibuka tamu ?to=) -->
-  <div id="floatingAdminBar" class="no-print fixed bottom-20 right-4 z-50 flex flex-col sm:flex-row items-end sm:items-center gap-2">
-    <button 
+  <!-- ===================================================== -->
+  <!-- TOMBOL MENGAMBANG KHUSUS PENGANTIN (POJOK KANAN BAWAH) -->
+  <!-- Otomatis disembunyikan ketika dibuka tamu (?to=...)    -->
+  <!-- ===================================================== -->
+  <div id="admin-floating-bar" class="no-print fixed bottom-6 right-4 z-50 flex flex-col sm:flex-row items-end sm:items-center gap-2">
+    <button
       type="button"
-      id="btnFloatDownload"
+      id="btn-download-html"
       onclick="downloadHtmlFile()"
-      class="px-3.5 py-2.5 rounded-full bg-cream-card/95 backdrop-blur-md border border-cream-border text-brown-dark text-xs font-sans font-semibold shadow-lg hover:bg-cream-box active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
+      class="px-4 py-2.5 rounded-full bg-cream-card/95 backdrop-blur-md border border-cream-boxBorder text-brown-dark text-xs font-semibold shadow-lg hover:bg-cream-box active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
     >
       <svg class="w-4 h-4 text-brown-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -658,162 +476,275 @@
       <span>Unduh HTML</span>
     </button>
 
-    <button 
+    <button
       type="button"
-      id="btnFloatLinkTamu"
-      onclick="toggleGeneratorModal(true)"
-      class="px-4 py-2.5 rounded-full bg-brown-dark text-cream-bg border border-brown-gold/60 text-xs font-sans font-semibold shadow-lg hover:bg-brown-medium active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
+      id="btn-open-share-modal"
+      onclick="openShareModal()"
+      class="px-4 py-2.5 rounded-full bg-brown-dark text-cream-card border border-brown-gold/60 text-xs font-semibold shadow-lg hover:bg-brown-medium active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
     >
       <svg class="w-4 h-4 text-cream-box shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
       </svg>
-      <span>Link Tamu &amp; WA</span>
+      <span>Kirim ke Tamu / WA</span>
     </button>
   </div>
 
+  <!-- ===================================================== -->
+  <!-- MODAL BAGIKAN UNDANGAN KE TAMU (z-[9999])             -->
+  <!-- ===================================================== -->
+  <div id="share-modal" class="no-print fixed inset-0 z-[9999] hidden items-center justify-center bg-brown-dark/60 backdrop-blur-xs p-4 overflow-y-auto">
+    <div id="share-modal-dialog" onclick="event.stopPropagation()" class="relative z-[10000] bg-cream-card border border-cream-border rounded-2xl w-full max-w-md p-5 sm:p-6 shadow-2xl my-auto">
+      <div class="flex items-center justify-between border-b border-cream-border pb-3">
+        <div>
+          <h3 class="font-display text-lg font-bold text-brown-dark">Bagikan Undangan ke Tamu</h3>
+          <p class="text-[11px] text-brown-gold">Otomatis mengisi nama penerima pada undangan</p>
+        </div>
+        <button
+          type="button"
+          onclick="closeShareModal()"
+          aria-label="Tutup"
+          class="p-1.5 rounded-lg text-brown-medium hover:bg-cream-box/70 transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-3.5">
+        <!-- Input Nama Tamu -->
+        <div>
+          <label for="input-guest-name" class="block text-xs font-semibold text-brown-dark mb-1">
+            Nama Tamu Undangan:
+          </label>
+          <input
+            type="text"
+            id="input-guest-name"
+            placeholder="Bapak Budi Santoso &amp; Keluarga"
+            oninput="syncShareLinks()"
+            class="w-full px-3.5 py-2 rounded-xl bg-white border border-cream-boxBorder text-sm text-brown-dark focus:outline-none focus:border-brown-gold"
+          />
+        </div>
+
+        <!-- Input Link Dasar GitHub Pages -->
+        <div>
+          <label for="input-base-url" class="block text-xs font-semibold text-brown-dark mb-1">
+            Link Dasar Undangan (GitHub Pages):
+          </label>
+          <input
+            type="url"
+            id="input-base-url"
+            value="https://asepahmad1430-coder.github.io/Undangan-baru/"
+            oninput="syncShareLinks()"
+            class="w-full px-3 py-2 rounded-xl bg-white border border-cream-boxBorder text-xs text-brown-dark focus:outline-none focus:border-brown-gold"
+          />
+        </div>
+
+        <!-- Hasil Link Khusus Tamu (?to=...) -->
+        <div>
+          <label for="output-guest-url" class="block text-xs font-semibold text-brown-dark mb-1">
+            Link Khusus Tamu:
+          </label>
+          <div class="flex items-center gap-2">
+            <input
+              type="text"
+              id="output-guest-url"
+              readonly
+              class="w-full px-3 py-2 rounded-xl bg-cream-box/50 border border-cream-boxBorder text-xs text-brown-medium select-all"
+            />
+            <button
+              type="button"
+              onclick="copyGuestLinkOnly()"
+              class="shrink-0 px-3.5 py-2 rounded-xl bg-brown-dark text-cream-card text-xs font-semibold hover:bg-brown-medium active:scale-95 transition-all cursor-pointer"
+            >
+              Salin Link
+            </button>
+          </div>
+        </div>
+
+        <!-- Pratinjau Pesan WhatsApp Otomatis -->
+        <div>
+          <label for="preview-wa-message" class="block text-xs font-semibold text-brown-dark mb-1">
+            Pratinjau Pesan WhatsApp:
+          </label>
+          <textarea
+            id="preview-wa-message"
+            rows="5"
+            readonly
+            class="w-full px-3 py-2 rounded-xl bg-cream-box/40 border border-cream-boxBorder text-[11px] leading-relaxed text-brown-dark resize-none focus:outline-none"
+          ></textarea>
+        </div>
+
+        <!-- Tombol Kirim WhatsApp (Tanpa preventDefault agar langsung membuka WhatsApp di Android & Desktop) -->
+        <div class="pt-1 flex flex-col gap-2">
+          <a
+            id="wa-direct-app"
+            href="whatsapp://send?text="
+            class="w-full py-3 px-4 rounded-xl bg-[#25D366] text-white text-xs sm:text-sm font-semibold hover:brightness-95 active:scale-[0.99] transition-all flex items-center justify-center gap-2 shadow-md no-underline"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>Kirim via Aplikasi WhatsApp</span>
+          </a>
+
+          <a
+            id="wa-web-link"
+            href="https://api.whatsapp.com/send?text="
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-xl bg-cream-box/80 border border-cream-boxBorder text-brown-dark text-xs font-semibold hover:bg-cream-box transition-all flex items-center justify-center gap-2 no-underline"
+          >
+            <span>Kirim via WhatsApp Web / Browser</span>
+          </a>
+
+          <button
+            type="button"
+            onclick="copyFullMessageAndLink()"
+            class="w-full py-2.5 px-4 rounded-xl bg-brown-gold text-white text-xs font-semibold hover:bg-brown-medium active:scale-[0.99] transition-all cursor-pointer"
+          >
+            Salin Pesan &amp; Link
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Notifikasi Toast Pengganti alert() -->
-  <div id="toastNotification" class="no-print fixed bottom-36 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 bg-brown-dark text-cream-bg px-4 py-2.5 rounded-full shadow-lg text-xs font-sans font-medium max-w-[90vw] text-center">
+  <div id="toast-box" class="no-print fixed bottom-24 left-1/2 -translate-x-1/2 z-[10001] hidden items-center gap-2 bg-brown-dark text-cream-card px-4 py-2.5 rounded-full shadow-lg text-xs font-medium max-w-[90vw] text-center">
     <svg class="w-4 h-4 text-cream-box shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
     </svg>
-    <span id="toastMessage">Tautan berhasil disalin!</span>
+    <span id="toast-message">Berhasil disalin!</span>
   </div>
 
   <script>
-    const DEFAULT_GITHUB_URL = 'https://asepahmad1430-coder.github.io/Undangan-baru/';
-    const guestDisplayEl = document.getElementById('guestNameDisplay');
-    const guestBoxContainerEl = document.getElementById('guestBoxContainer');
-    const inputGuestEl = document.getElementById('inputGuestName');
-    const inputBaseUrlEl = document.getElementById('inputBaseUrl');
-    const urlOutputEl = document.getElementById('generatedUrlOutput');
-    const waPreviewEl = document.getElementById('waMessagePreview');
-    const btnSendWaEl = document.getElementById('btnSendWhatsApp');
-    const btnOpenWaAppEl = document.getElementById('btnOpenWaApp');
-    const modalEl = document.getElementById('generatorModal');
-    const floatingAdminBarEl = document.getElementById('floatingAdminBar');
+    const GITHUB_PAGES_URL = 'https://asepahmad1430-coder.github.io/Undangan-baru/';
+    const MAPS_URL = 'https://maps.app.goo.gl/ww8ZbFvEHqbys5d67';
 
-    // Deteksi apakah sedang berjalan di lingkungan preview sementara (about:srcdoc, blob, localhost, iframe sandbox)
-    function isTemporaryPreviewEnv() {
-      const href = window.location.href || '';
-      const origin = window.location.origin || '';
-      return (
-        origin === 'null' ||
-        href.startsWith('blob:') ||
-        href.startsWith('data:') ||
-        href.startsWith('about:') ||
-        href.includes('googleusercontent.com') ||
-        href.includes('webcontainer')
-      );
-    }
+    const guestNameDisplayEl = document.getElementById('guest-name-display');
+    const guestBoxWrapperEl = document.getElementById('guest-box-wrapper');
+    const editHintTextEl = document.getElementById('edit-hint-text');
+    const adminFloatingBarEl = document.getElementById('admin-floating-bar');
+    const shareModalEl = document.getElementById('share-modal');
 
-    function initBaseUrl() {
-      const noticeEl = document.getElementById('previewUrlNotice');
-      if (isTemporaryPreviewEnv()) {
-        inputBaseUrlEl.value = DEFAULT_GITHUB_URL;
-        noticeEl.classList.remove('hidden');
-      } else {
-        inputBaseUrlEl.value = window.location.origin + window.location.pathname;
-        noticeEl.classList.add('hidden');
+    const inputGuestNameEl = document.getElementById('input-guest-name');
+    const inputBaseUrlEl = document.getElementById('input-base-url');
+    const outputGuestUrlEl = document.getElementById('output-guest-url');
+    const previewWaMessageEl = document.getElementById('preview-wa-message');
+    const waDirectAppEl = document.getElementById('wa-direct-app');
+    const waWebLinkEl = document.getElementById('wa-web-link');
+
+    // Deteksi URL dasar (gunakan GitHub Pages jika berada di pratinjau/lokal, atau URL aktif jika di github.io)
+    function resolveInitialBaseUrl() {
+      const hostname = (window.location.hostname || '').toLowerCase();
+      if (hostname.endsWith('github.io')) {
+        return window.location.origin + window.location.pathname;
       }
+      return GITHUB_PAGES_URL;
     }
 
-    // 1. Inisialisasi: Baca parameter ?to= atau ?kepada= & ?mode=edit dari URL saat halaman dibuka
-    function initGuestFromURL() {
-      initBaseUrl();
+    // Parse parameter URL (?to=, mendukung %20, +, &, gelar, dan ?mode=edit)
+    function initInvitation() {
+      inputBaseUrlEl.value = resolveInitialBaseUrl();
+
       try {
-        const params = new URLSearchParams(window.location.search);
-        const rawGuest = params.get('to') || params.get('kepada') || params.get('tamu');
-        const modeParam = (params.get('mode') || '').toLowerCase();
-        const hasGuestParam = Boolean(rawGuest && rawGuest.trim() !== '');
-        
-        if (hasGuestParam) {
-          let decodedName = rawGuest.trim();
+        const searchParams = new URLSearchParams(window.location.search);
+        const rawTo = searchParams.get('to') || searchParams.get('kepada') || searchParams.get('tamu');
+        const modeParam = (searchParams.get('mode') || '').toLowerCase();
+        const isRecipientView = Boolean(rawTo && rawTo.trim() !== '');
+
+        if (isRecipientView) {
+          let parsedGuest = rawTo.trim();
           try {
-            decodedName = decodeURIComponent(decodedName);
+            parsedGuest = decodeURIComponent(parsedGuest);
           } catch (e) {
-            // Gunakan hasil URLSearchParams jika sudah ter-decode
+            // URLSearchParams sudah men-decode simbol + dan %20 secara otomatis
           }
-          guestDisplayEl.textContent = decodedName;
-          inputGuestEl.value = decodedName;
+          guestNameDisplayEl.textContent = parsedGuest;
+          inputGuestNameEl.value = parsedGuest;
+
+          // Sembunyikan petunjuk edit & tombol mengambang pengantin untuk tampilan penerima yang bersih
+          if (modeParam !== 'edit') {
+            editHintTextEl.classList.add('hidden');
+            adminFloatingBarEl.classList.add('hidden');
+            guestNameDisplayEl.setAttribute('contenteditable', 'false');
+          }
         } else {
-          guestDisplayEl.textContent = 'Tamu Undangan';
-          inputGuestEl.value = '';
+          guestNameDisplayEl.textContent = 'Tamu Undangan';
+          inputGuestNameEl.value = '';
+          editHintTextEl.classList.remove('hidden');
+          adminFloatingBarEl.classList.remove('hidden');
+          guestNameDisplayEl.setAttribute('contenteditable', 'true');
         }
 
-        // Logika Cerdas Tampilan Bilah Mengambang:
-        // Sembunyikan otomatis jika dibuka tamu menggunakan ?to= (tanpa ?mode=edit),
-        // tampilkan langsung saat dibuka tanpa ?to= (editing/pratinjau) atau dengan ?mode=edit.
-        if (hasGuestParam && modeParam !== 'edit') {
-          floatingAdminBarEl.classList.add('hidden');
-        } else {
-          floatingAdminBarEl.classList.remove('hidden');
-        }
-
-        // Otomatis buka panel pembuat link tamu jika URL diakses dengan ?mode=edit
         if (modeParam === 'edit') {
-          setTimeout(() => toggleGeneratorModal(true), 150);
+          adminFloatingBarEl.classList.remove('hidden');
+          editHintTextEl.classList.remove('hidden');
+          guestNameDisplayEl.setAttribute('contenteditable', 'true');
+          setTimeout(openShareModal, 150);
         }
       } catch (err) {
-        console.error('Gagal membaca parameter URL:', err);
+        console.error('Gagal memproses parameter URL:', err);
       }
-      updateGeneratedLink();
+
+      syncShareLinks();
     }
 
-    // Ketuk 3 kali pada kotak nama tamu untuk memunculkan kembali bilah admin & membuka panel pembuat link
-    let tapCount = 0;
-    let tapResetTimer = null;
-    if (guestBoxContainerEl) {
-      guestBoxContainerEl.addEventListener('click', () => {
-        tapCount += 1;
-        clearTimeout(tapResetTimer);
-        if (tapCount >= 3) {
-          tapCount = 0;
-          floatingAdminBarEl.classList.remove('hidden');
-          toggleGeneratorModal(true);
-        } else {
-          tapResetTimer = setTimeout(() => {
-            tapCount = 0;
-          }, 650);
-        }
-      });
-    }
-
-    // 2. Sinkronisasi saat pengguna mengedit nama tamu langsung di kotak cover
-    guestDisplayEl.addEventListener('input', () => {
-      const currentText = guestDisplayEl.textContent.trim();
-      inputGuestEl.value = currentText === 'Tamu Undangan' ? '' : currentText;
-      updateGeneratedLink();
-    });
-
-    guestDisplayEl.addEventListener('blur', () => {
-      if (guestDisplayEl.textContent.trim() === '') {
-        guestDisplayEl.textContent = 'Tamu Undangan';
+    // Ketuk 3x pada kotak nama tamu untuk membuka mode pengantin kapan saja
+    let tripleTapCount = 0;
+    let tripleTapTimer = null;
+    guestBoxWrapperEl.addEventListener('click', () => {
+      tripleTapCount += 1;
+      clearTimeout(tripleTapTimer);
+      if (tripleTapCount >= 3) {
+        tripleTapCount = 0;
+        adminFloatingBarEl.classList.remove('hidden');
+        editHintTextEl.classList.remove('hidden');
+        guestNameDisplayEl.setAttribute('contenteditable', 'true');
+        openShareModal();
+      } else {
+        tripleTapTimer = setTimeout(() => {
+          tripleTapCount = 0;
+        }, 650);
       }
     });
 
-    // 3. Membuat URL lengkap dengan parameter ?to=
-    function buildInviteUrl(guestName) {
-      let baseUrl = (inputBaseUrlEl.value || '').trim();
-      if (!baseUrl) {
-        baseUrl = isTemporaryPreviewEnv()
-          ? DEFAULT_GITHUB_URL
-          : (window.location.origin + window.location.pathname);
-      }
-      // Hapus query lama jika pengguna menempelkan URL yang sudah berparameter
-      baseUrl = baseUrl.split('?')[0];
+    // Sinkronisasi pengeditan langsung di kotak nama tamu
+    guestNameDisplayEl.addEventListener('input', () => {
+      const text = guestNameDisplayEl.textContent.trim();
+      inputGuestNameEl.value = text === 'Tamu Undangan' ? '' : text;
+      syncShareLinks();
+    });
 
-      const trimmed = (guestName || '').trim();
-      if (!trimmed) return baseUrl;
-      return `${baseUrl}?to=${encodeURIComponent(trimmed)}`;
+    guestNameDisplayEl.addEventListener('blur', () => {
+      if (guestNameDisplayEl.textContent.trim() === '') {
+        guestNameDisplayEl.textContent = 'Tamu Undangan';
+      }
+    });
+
+    // Bangun URL khusus tamu (?to=...)
+    function buildGuestUrl(guestName) {
+      let base = (inputBaseUrlEl.value || '').trim();
+      if (!base) {
+        base = resolveInitialBaseUrl();
+      }
+      base = base.split('?')[0];
+
+      const cleanName = (guestName || '').trim();
+      if (!cleanName) {
+        return base;
+      }
+      return `${base}?to=${encodeURIComponent(cleanName)}`;
     }
 
-    // Menyusun teks pesan undangan WhatsApp lengkap
-    function buildWhatsAppMessage(guestName, inviteLink) {
-      const displayGuest = (guestName || '').trim() || 'Bapak/Ibu/Saudara/i';
+    // Bangun teks pesan WhatsApp sesuai KBBI & lengkap dengan jadwal, link undangan, serta Google Maps
+    function buildWhatsAppMessage(guestName, guestInviteUrl) {
+      const recipientLabel = (guestName || '').trim() || 'Bapak/Ibu/Saudara/i';
       return (
 `Assalamualaikum warahmatullahi wabarakatuh.
 
-Kepada Yth. *${displayGuest}*,
+Kepada Yth. *${recipientLabel}*,
 
 Tanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami:
 
@@ -823,8 +754,11 @@ Hari/Tanggal : Minggu, 20 Desember 2026
 Waktu : 08.00 WIB – Selesai
 Lokasi : Kp. Cirumput RT 005 RW 003 Desa Cirumput, Kec. Cugenang, Kab. Cianjur
 
-Info selengkapnya & petunjuk lokasi dapat diakses melalui tautan undangan berikut:
-${inviteLink}
+Buka undangan digital lengkap melalui tautan berikut:
+${guestInviteUrl}
+
+Petunjuk lokasi Google Maps:
+${MAPS_URL}
 
 Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.
 
@@ -832,193 +766,170 @@ Wassalamualaikum warahmatullahi wabarakatuh.`
       );
     }
 
-    // Memperbarui link ?to=, pratinjau pesan, dan href tombol <a> WhatsApp secara real-time
-    function updateGeneratedLink() {
-      const nameVal = inputGuestEl.value;
-      const fullInviteUrl = buildInviteUrl(nameVal);
-      const waText = buildWhatsAppMessage(nameVal, fullInviteUrl);
-      const encodedText = encodeURIComponent(waText);
+    // Perbarui seluruh tautan & href WhatsApp secara real-time tanpa preventDefault
+    function syncShareLinks() {
+      const guestName = inputGuestNameEl.value;
+      const guestUrl = buildGuestUrl(guestName);
+      const waMessage = buildWhatsAppMessage(guestName, guestUrl);
+      const encodedWaMessage = encodeURIComponent(waMessage);
 
-      urlOutputEl.value = fullInviteUrl;
-      waPreviewEl.value = waText;
+      outputGuestUrlEl.value = guestUrl;
+      previewWaMessageEl.value = waMessage;
 
-      // Perbarui atribut href langsung pada elemen <a> agar kompatibel di mobile, Android Chrome & iframe
-      btnSendWaEl.href = `https://api.whatsapp.com/send?text=${encodedText}`;
-      btnOpenWaAppEl.href = `whatsapp://send?text=${encodedText}`;
+      waDirectAppEl.href = `whatsapp://send?text=${encodedWaMessage}`;
+      waWebLinkEl.href = `https://api.whatsapp.com/send?text=${encodedWaMessage}`;
     }
 
-    // Saat tombol Kirim via WhatsApp diklik: salin otomatis ke clipboard sebagai cadangan
-    function handleWhatsAppClick() {
-      updateGeneratedLink();
-      copyTextSilently(waPreviewEl.value);
-      showToast('Membuka WhatsApp... (Teks juga otomatis tersalin)');
+    // Utilitas salin teks ke clipboard (mendukung iFrame & Android Chrome)
+    function copyTextSafely(text, inputFallbackEl) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).catch(() => {
+          execCommandFallback(text, inputFallbackEl);
+        });
+      } else {
+        execCommandFallback(text, inputFallbackEl);
+      }
     }
 
-    function copyTextSilently(text) {
-      const tempArea = document.createElement('textarea');
-      tempArea.value = text;
-      tempArea.style.position = 'fixed';
-      tempArea.style.opacity = '0';
-      document.body.appendChild(tempArea);
-      tempArea.select();
-      tempArea.setSelectionRange(0, 99999);
+    function execCommandFallback(text, inputFallbackEl) {
+      if (inputFallbackEl && typeof inputFallbackEl.select === 'function') {
+        inputFallbackEl.focus();
+        inputFallbackEl.select();
+        inputFallbackEl.setSelectionRange(0, 99999);
+        try {
+          document.execCommand('copy');
+          return;
+        } catch (e) {
+          // Lanjutkan ke textarea sementara
+        }
+      }
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = text;
+      tempTextArea.style.position = 'fixed';
+      tempTextArea.style.opacity = '0';
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      tempTextArea.setSelectionRange(0, 99999);
       try {
         document.execCommand('copy');
       } catch (e) {
-        // Abaikan jika gagal
+        // Abaikan jika dibatasi
       }
-      document.body.removeChild(tempArea);
+      document.body.removeChild(tempTextArea);
     }
 
-    // 4. Terapkan nama dari modal ke halaman aktif dan perbarui URL browser tanpa reload
-    function applyToCurrentPage() {
-      const nameVal = inputGuestEl.value.trim();
-      guestDisplayEl.textContent = nameVal || 'Tamu Undangan';
-      
-      try {
-        const localBase = window.location.origin + window.location.pathname;
-        const newLocalUrl = nameVal ? `${localBase}?to=${encodeURIComponent(nameVal)}` : localBase;
-        window.history.replaceState({}, '', newLocalUrl);
-      } catch (e) {
-        // Abaikan jika dijalankan di lingkungan sandbox tanpa history API
-      }
-
-      toggleGeneratorModal(false);
-      showToast('Nama tamu berhasil diperbarui!');
+    function copyGuestLinkOnly() {
+      syncShareLinks();
+      copyTextSafely(outputGuestUrlEl.value, outputGuestUrlEl);
+      showToast('Berhasil disalin!');
     }
 
-    // 5. Salin tautan undangan (?to=) menggunakan document.execCommand('copy')
-    function copyInviteLink() {
-      updateGeneratedLink();
-      urlOutputEl.select();
-      urlOutputEl.setSelectionRange(0, 99999);
-      try {
-        document.execCommand('copy');
-        showToast('Link undangan tamu berhasil disalin!');
-      } catch (err) {
-        showToast('Silakan salin link dari kotak di atas.');
-      }
+    function copyFullMessageAndLink() {
+      syncShareLinks();
+      copyTextSafely(previewWaMessageEl.value, previewWaMessageEl);
+      showToast('Berhasil disalin!');
     }
 
-    // Salin seluruh teks undangan WhatsApp ke clipboard
-    function copyWaMessageText() {
-      updateGeneratedLink();
-      waPreviewEl.select();
-      waPreviewEl.setSelectionRange(0, 99999);
-      try {
-        document.execCommand('copy');
-        showToast('Teks undangan WhatsApp berhasil disalin!');
-      } catch (err) {
-        showToast('Silakan salin teks dari kotak pratinjau.');
-      }
-    }
-
-    // 6. Unduh file index.html lengkap untuk diunggah ke GitHub Pages (Blob + fallback data URI)
+    // Unduh file bersih bernama index.html siap unggah ke GitHub repository Undangan-baru
     function downloadHtmlFile() {
-      try {
-        const docClone = document.documentElement.cloneNode(true);
-        // Pastikan modal tertutup, toast tersembunyi, dan bilah mengambang siap di file hasil unduhan
-        const clonedModal = docClone.querySelector('#generatorModal');
-        if (clonedModal) {
-          clonedModal.classList.add('hidden');
-          clonedModal.classList.remove('flex');
-        }
-        const clonedToast = docClone.querySelector('#toastNotification');
-        if (clonedToast) {
-          clonedToast.classList.add('hidden');
-          clonedToast.classList.remove('flex');
-        }
-        const clonedFloatBar = docClone.querySelector('#floatingAdminBar');
-        if (clonedFloatBar) {
-          clonedFloatBar.classList.remove('hidden');
-        }
-        const clonedGuest = docClone.querySelector('#guestNameDisplay');
-        if (clonedGuest) {
-          clonedGuest.textContent = 'Tamu Undangan';
-        }
-        const clonedInputGuest = docClone.querySelector('#inputGuestName');
-        if (clonedInputGuest) {
-          clonedInputGuest.setAttribute('value', '');
-        }
+      const docClone = document.documentElement.cloneNode(true);
 
-        const htmlContent = '<!DOCTYPE html>\n' + docClone.outerHTML;
-        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
-        const downloadUrl = URL.createObjectURL(blob);
-        const link = document.createElement('a');
-        link.href = downloadUrl;
-        link.download = 'index.html';
-        link.style.display = 'none';
-        document.body.appendChild(link);
-        link.click();
+      const clonedModal = docClone.querySelector('#share-modal');
+      if (clonedModal) {
+        clonedModal.classList.add('hidden');
+        clonedModal.classList.remove('flex');
+      }
+
+      const clonedToast = docClone.querySelector('#toast-box');
+      if (clonedToast) {
+        clonedToast.classList.add('hidden');
+        clonedToast.classList.remove('flex');
+      }
+
+      const clonedAdminBar = docClone.querySelector('#admin-floating-bar');
+      if (clonedAdminBar) {
+        clonedAdminBar.classList.remove('hidden');
+      }
+
+      const clonedEditHint = docClone.querySelector('#edit-hint-text');
+      if (clonedEditHint) {
+        clonedEditHint.classList.remove('hidden');
+      }
+
+      const clonedGuestDisplay = docClone.querySelector('#guest-name-display');
+      if (clonedGuestDisplay) {
+        clonedGuestDisplay.textContent = 'Tamu Undangan';
+        clonedGuestDisplay.setAttribute('contenteditable', 'true');
+      }
+
+      const clonedInputGuest = docClone.querySelector('#input-guest-name');
+      if (clonedInputGuest) {
+        clonedInputGuest.setAttribute('value', '');
+      }
+
+      const cleanHtmlString = '<!DOCTYPE html>\n' + docClone.outerHTML;
+
+      try {
+        const blob = new Blob([cleanHtmlString], { type: 'text/html;charset=utf-8' });
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = 'index.html';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
 
         setTimeout(() => {
-          document.body.removeChild(link);
-          URL.revokeObjectURL(downloadUrl);
-        }, 1000);
+          document.body.removeChild(a);
+          URL.revokeObjectURL(blobUrl);
+        }, 1200);
 
         showToast('File index.html berhasil diunduh!');
       } catch (err) {
-        try {
-          // Fallback menggunakan Data URI apabila Blob URL dibatasi browser/iframe
-          const htmlFallback = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-          const dataUri = 'data:text/html;charset=utf-8,' + encodeURIComponent(htmlFallback);
-          const fallbackLink = document.createElement('a');
-          fallbackLink.href = dataUri;
-          fallbackLink.download = 'index.html';
-          document.body.appendChild(fallbackLink);
-          fallbackLink.click();
-          document.body.removeChild(fallbackLink);
-          showToast('File index.html berhasil diunduh!');
-        } catch (fallbackErr) {
-          showToast('Gagal mengunduh file HTML.');
-        }
+        const dataUri = 'data:text/html;charset=utf-8,' + encodeURIComponent(cleanHtmlString);
+        window.open(dataUri, '_blank');
+        showToast('Membuka index.html di tab baru...');
       }
     }
 
-    function scrollToContent() {
-      const content = document.getElementById('pageContent');
-      content.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-
-    function toggleGeneratorModal(show) {
-      if (show) {
-        const currentDisplayed = guestDisplayEl.textContent.trim();
-        if (currentDisplayed !== 'Tamu Undangan') {
-          inputGuestEl.value = currentDisplayed;
-        }
-        updateGeneratedLink();
-        modalEl.classList.remove('hidden');
-        modalEl.classList.add('flex');
-        setTimeout(() => inputGuestEl.focus(), 50);
-      } else {
-        modalEl.classList.add('hidden');
-        modalEl.classList.remove('flex');
+    function openShareModal() {
+      const displayed = guestNameDisplayEl.textContent.trim();
+      if (displayed && displayed !== 'Tamu Undangan') {
+        inputGuestNameEl.value = displayed;
       }
+      syncShareLinks();
+      shareModalEl.classList.remove('hidden');
+      shareModalEl.classList.add('flex');
+      setTimeout(() => inputGuestNameEl.focus(), 50);
     }
 
-    // Tutup modal saat klik area gelap di luar kotak
-    modalEl.addEventListener('click', (e) => {
-      if (e.target === modalEl) {
-        toggleGeneratorModal(false);
+    function closeShareModal() {
+      shareModalEl.classList.add('hidden');
+      shareModalEl.classList.remove('flex');
+    }
+
+    shareModalEl.addEventListener('click', (e) => {
+      if (e.target === shareModalEl) {
+        closeShareModal();
       }
     });
 
-    let toastTimer;
-    function showToast(msg) {
-      const toast = document.getElementById('toastNotification');
-      const toastMsg = document.getElementById('toastMessage');
-      toastMsg.textContent = msg;
-      toast.classList.remove('hidden');
-      toast.classList.add('flex');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.add('hidden');
-        toast.classList.remove('flex');
-      }, 2800);
+    let toastTimeout = null;
+    function showToast(message) {
+      const toastBox = document.getElementById('toast-box');
+      const toastMessage = document.getElementById('toast-message');
+      toastMessage.textContent = message;
+      toastBox.classList.remove('hidden');
+      toastBox.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toastBox.classList.add('hidden');
+        toastBox.classList.remove('flex');
+      }, 2600);
     }
 
-    // Jalankan saat halaman selesai dimuat
-    window.addEventListener('DOMContentLoaded', initGuestFromURL);
+    window.addEventListener('DOMContentLoaded', initInvitation);
   </script>
 </body>
 </html>
